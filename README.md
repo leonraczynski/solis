@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/icons/solis-readme-heading.svg" width="128" height="48" alt="Solis"></h1>
+<h1><img src="assets/icons/solis-readme-heading.svg" width="128" height="48" alt="Solis"></h1>
 
 [![Core — Python 3.11+][badge-python]][tech-python]
 [![Desktop — PySide6 + Qt Quick][badge-pyside6]][tech-pyside6]
