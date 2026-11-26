@@ -1,0 +1,21 @@
+/ai/
+/build/
+__pycache__/
+*.py[cod]
+
+# Lokalne dane, logi i konfiguracja
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+!.env.example
+
+# Prywatne klucze i certyfikaty do podpisywania
+*.key
+*.pfx
+*.p12
